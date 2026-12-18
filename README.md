@@ -1,4 +1,4 @@
- Computational Graphics and Visualization
+Computational Graphics and Visualization
 
 This repository showcases my work in computational graphics and visualization, completed as part of my Computer Science program at Southern New Hampshire University (SNHU).
 
@@ -49,4 +49,5 @@ Computer science continues to provide me with skills that I can apply to both my
 - Lighting and Material Implementation
 - Software Design and Development
 - Iterative Development and Testing
+
 *This project represents my continued development as a Computer Science student with a focus on software engineering and practical programming skills.*
